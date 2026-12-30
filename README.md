@@ -4,8 +4,9 @@ Watches flow across a work graph (SumCode projects / bead-bus) and flags where
 work silently stalls or dies; the Escalation Dampening Engine (EDE) decides
 who gets woken, how loud, on what clock, and when to shut up.
 
-**Status: PROPOSED — staging only.** SPEC V1 (`docs/SPEC-V1.md`) is a proposed
-spec; nothing here is a published product. Evidence level: the SPEC V1
+**Status: PROPOSED — published at github.com/BrandonDucar/bottleneck-radar.**
+SPEC V1 (`docs/SPEC-V1.md`) is a proposed spec; the repo is published, the
+spec is not a shipped product. Evidence level: the SPEC V1
 implementation below was checker-executed **8/8 OK** in the Cycle 23 Dropbox
 check, with module hashes matching the author's claims. The EDE muted-proof
 harness was host-executed **20/20** in the Cycle 26 check; its graduation
@@ -36,9 +37,9 @@ node --test ede_muted_proof_harness_v1_20261230.test.mjs
 - Muted-proof graduation is `UNPROVEN_IN_QUIET` — by the harness's own rules,
   not an oversight.
 
-> **License: PROPOSED.** The `LICENSE` file in this repo is MIT, staged
-> 2026-12-29. It is **not decided** — Brandon ratifies the license at publish
-> time. Do not treat this staging copy as a published grant.
+> **License: MIT.** The `LICENSE` file in this repo is MIT, staged
+> 2026-12-29 and published with this repo at
+> github.com/BrandonDucar/bottleneck-radar.
 
 ## Provenance
 
@@ -47,4 +48,4 @@ Staged locally 2026-12-29 from the graded DreamNet thread artifacts of
 as graded; every file whose graded SHA-256 was on record reproduces that hash
 byte-for-byte (see the staging packet). The source drops in
 `~/workspace/dreamnet/dropbox-check-20261229/` remain the graded record.
-This repo is a local staging extraction — **not published, no remote**.
+This repo is published at github.com/BrandonDucar/bottleneck-radar.
